@@ -1,0 +1,5 @@
+reference/
+dist/
+.vercel/
+node_modules/
+prepare-images.cjs
